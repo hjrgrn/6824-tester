@@ -1,2 +1,4 @@
-github.com/hjrgrn/6824-labrpc v0.0.0-20260605094647-59523ea9e408 h1:JK+vctmyeQdsmrt6+ht7CAG2tUJPrK9xZi0lI05Y0nA=
-github.com/hjrgrn/6824-labrpc v0.0.0-20260605094647-59523ea9e408/go.mod h1:VeN/PqyFXvlOjOIM2qxnq6HlLZ79fPIWoJjGiJ39fqg=
+github.com/hjrgrn/6824-labgob v0.0.0-20260709143604-1087d319217a h1:o+xrT7ztsa8pESsL7cAioZPUUPs9ieZhzzQCklVr26M=
+github.com/hjrgrn/6824-labgob v0.0.0-20260709143604-1087d319217a/go.mod h1:iNRneqi/iMDYJL7U5256qES++A4gCHTjXW7o/kZWE20=
+github.com/hjrgrn/6824-labrpc v0.0.0-20260720141003-f9b1366440ae h1:1vKj6talyPozL0FE/GnC1bN+8vYdPaJqD5LSjPTNjvQ=
+github.com/hjrgrn/6824-labrpc v0.0.0-20260720141003-f9b1366440ae/go.mod h1:S+x03c8BqLmENTvfBW4VRS2F1qFYK3t0Z0qmkLjh/Uc=
